@@ -89,7 +89,16 @@ We value clear code, security by design, client ownership of commissioned softwa
 </picture>
 
 <!-- CYZER:ACTIVITY:START -->
-_Waiting for the first refresh of public organization data._
+| Active public repositories | Public stars |
+| ---: | ---: |
+| **0** | **0** |
+
+**Most common primary languages:** No public data yet.
+
+**Recent public releases**
+_No releases found in recently pushed public repositories._
+
+<sub>Last refresh: 2026-12-19 UTC · Public data only.</sub>
 <!-- CYZER:ACTIVITY:END -->
 
 <details>
