@@ -98,7 +98,7 @@ Valorizamos código claro, segurança desde o projeto, propriedade do cliente so
 **Releases públicas recentes**
 _Nenhuma release encontrada nos repositórios públicos com push recente._
 
-<sub>Última atualização: 2026-12-24 UTC · Somente dados públicos.</sub>
+<sub>Última atualização: 2026-12-26 UTC · Somente dados públicos.</sub>
 <!-- CYZER:ACTIVITY:END -->
 
 <details>
