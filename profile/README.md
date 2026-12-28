@@ -91,14 +91,17 @@ Valorizamos código claro, segurança desde o projeto, propriedade do cliente so
 <!-- CYZER:ACTIVITY:START -->
 | Repositórios públicos não arquivados | Estrelas públicas |
 | ---: | ---: |
-| **0** | **0** |
+| **4** | **0** |
 
-**Linguagens principais mais frequentes:** Sem dados públicos ainda.
+**Linguagens principais mais frequentes:** Kotlin
 
 **Releases públicas recentes**
-_Nenhuma release encontrada nos repositórios públicos com push recente._
+- [CyzerCalendar-FOSS · v1.3.0](https://github.com/CyzerCorp/CyzerCalendar-FOSS/releases/tag/v1.3.0) · 2026-12-28
+- [CyzerCalendar-FOSS · v1.2.0](https://github.com/CyzerCorp/CyzerCalendar-FOSS/releases/tag/v1.2.0) · 2026-12-28
+- [CyzerCalendar-FOSS · v1.1.0](https://github.com/CyzerCorp/CyzerCalendar-FOSS/releases/tag/v1.1.0) · 2026-12-28
+- [CyzerCalendar-FOSS · v1.0.0](https://github.com/CyzerCorp/CyzerCalendar-FOSS/releases/tag/v1.0.0) · 2026-12-28
 
-<sub>Última atualização: 2026-12-27 UTC · Somente dados públicos.</sub>
+<sub>Última atualização: 2026-12-28 UTC · Somente dados públicos.</sub>
 <!-- CYZER:ACTIVITY:END -->
 
 <details>
