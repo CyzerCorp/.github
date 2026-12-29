@@ -101,7 +101,7 @@ We value clear code, security by design, client ownership of commissioned softwa
 - [CyzerCalendar-FOSS · v1.1.0](https://github.com/CyzerCorp/CyzerCalendar-FOSS/releases/tag/v1.1.0) · 2026-12-28
 - [CyzerCalendar-FOSS · v1.0.0](https://github.com/CyzerCorp/CyzerCalendar-FOSS/releases/tag/v1.0.0) · 2026-12-28
 
-<sub>Last refresh: 2026-12-28 UTC · Public data only.</sub>
+<sub>Last refresh: 2026-12-29 UTC · Public data only.</sub>
 <!-- CYZER:ACTIVITY:END -->
 
 <details>
